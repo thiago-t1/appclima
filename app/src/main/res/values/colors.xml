@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cores principais -->
+    <color name="azul_primario">#1565C0</color>
+    <color name="azul_secundario">#1E88E5</color>
+    <color name="azul_claro">#42A5F5</color>
+    <color name="verde_salvar">#2E7D32</color>
+    <color name="amarelo_favorito">#F9A825</color>
+
+    <!-- Fundos -->
+    <color name="fundo_gradiente">#1A237E</color>
+    <color name="fundo_claro">#F5F5F5</color>
+    <color name="card_fundo">#FFFFFF</color>
+
+    <!-- Textos -->
+    <color name="texto_principal">#212121</color>
+    <color name="texto_secundario">#757575</color>
+    <color name="texto_dica">#BDBDBD</color>
+    <color name="branco">#FFFFFF</color>
+    <color name="branco_translucido">#B3FFFFFF</color>
+    <color name="transparente">#00000000</color>
+
+    <!-- Divisores -->
+    <color name="divisor">#E0E0E0</color>
+
+    <!-- Material theme -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

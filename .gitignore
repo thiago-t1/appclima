@@ -1,0 +1,21 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android Studio
+.idea/
+*.iml
+local.properties
+.DS_Store
+
+# Keystore (nunca commitar chaves de assinatura)
+*.jks
+*.keystore
+
+# Arquivos de cache
+*.class
+*.dex
+
+# NDK
+obj/

@@ -1,0 +1,2 @@
+-keep class com.climatempo.model.** { *; }
+-keep class com.climatempo.network.** { *; }

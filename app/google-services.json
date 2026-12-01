@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "491938398838",
+    "project_id": "clima-gps-af",
+    "storage_bucket": "clima-gps-af.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:491938398838:android:dcadfdb44594b6e5dd5557",
+        "android_client_info": {
+          "package_name": "com.climatempo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAhXXQmn5Z2rtQ3F1mMaJvX-ncYS01zmo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

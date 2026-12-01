@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Clima GPS</string>
+    <string name="btn_obter_localizacao">Obter Localização e Clima</string>
+    <string name="btn_salvar">Salvar no Firebase</string>
+    <string name="btn_historico">Ver Histórico de Consultas</string>
+    <string name="label_temperatura">Temperatura</string>
+    <string name="label_sensacao">Sensação térmica</string>
+    <string name="label_condicao">Condição do tempo</string>
+    <string name="label_vento">Velocidade do vento</string>
+    <string name="label_observacao">Observação pessoal</string>
+    <string name="label_favorita">Marcar como Favorita</string>
+    <string name="historico_title">Histórico de Consultas</string>
+    <string name="chip_todas">Todas</string>
+    <string name="chip_favoritas">Favoritas</string>
+    <string name="msg_salvo">Consulta salva com sucesso!</string>
+    <string name="msg_excluido">Consulta excluída com sucesso!</string>
+    <string name="msg_atualizado">Consulta atualizada com sucesso!</string>
+    <string name="erro_sem_dados">Obtenha a localização e os dados climáticos antes de salvar.</string>
+    <string name="erro_sem_internet">Sem conexão com a internet.</string>
+</resources>
